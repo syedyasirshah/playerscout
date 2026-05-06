@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env.local
+
+# ML trained models (binary, generated)
+backend/app/ml/trained_models/*.joblib
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Docker volumes
+postgres_data/
+redis_data/
+
+# Logs
+*.log
+celerybeat-schedule
+celerybeat-schedule.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
